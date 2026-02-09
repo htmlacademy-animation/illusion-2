@@ -1,7 +1,10 @@
 import AccentTypographyBuild from './accent-typography-builder';
+import SmilAnimationManager from './smil-animation';
 
 export default class PageSwitchHandler {
   constructor(app) {
+    this.smilAnimations = new SmilAnimationManager();
+
     const animationTopScreenTextLine1 = new AccentTypographyBuild(`.slogan__col--1`, 500, `accent-typography--active`, `transform`);
     const animationTopScreenTextLine2 = new AccentTypographyBuild(`.slogan__col--2`, 500, `accent-typography--active`, `transform`);
     const animationTopScreenTextLine3 = new AccentTypographyBuild(`.slogan__col--3`, 500, `accent-typography--active`, `transform`);
